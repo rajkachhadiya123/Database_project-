@@ -1,0 +1,16 @@
+# Build output
+*.class
+target/
+
+# MongoDB driver jars (download again, see README)
+lib/
+
+# Local assistant notes (contain personal account details)
+CLAUDE.md
+_helpers/
+
+# Python / IDE
+venv/
+__pycache__/
+.vscode/
+.idea/
