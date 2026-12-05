@@ -1,0 +1,45 @@
+﻿26/12/05 18:18:27 INFO SparkEnv: Registering MapOutputTracker
+26/12/05 18:18:27 INFO SparkEnv: Registering BlockManagerMaster
+26/12/05 18:18:28 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/05 18:18:28 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/05 18:18:31 INFO MetricsConfig: Loaded properties from hadoop-metrics2.properties
+26/12/05 18:18:31 INFO MetricsSystemImpl: Scheduled Metric snapshot period at 10 second(s).
+26/12/05 18:18:31 INFO MetricsSystemImpl: google-hadoop-file-system metrics system started
+26/12/05 18:18:32 INFO DataprocSparkPlugin: Registered 188 driver metrics
+26/12/05 18:18:34 INFO DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at csci5408-spark-cluster-m.northamerica-northeast1-c.c.csci5408-spark-21310.internal./10.162.0.4:8032
+26/12/05 18:18:35 INFO AHSProxy: Connecting to Application History server at csci5408-spark-cluster-m.northamerica-northeast1-c.c.csci5408-spark-21310.internal./10.162.0.4:10200
+26/12/05 18:18:37 INFO Configuration: resource-types.xml not found
+26/12/05 18:18:37 INFO ResourceUtils: Unable to find 'resource-types.xml'.
+26/12/05 18:18:40 INFO YarnClientImpl: Submitted application application_1796494570474_0001
+26/12/05 18:18:41 INFO DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at csci5408-spark-cluster-m.northamerica-northeast1-c.c.csci5408-spark-21310.internal./10.162.0.4:8030
+26/12/05 18:18:45 INFO RequestTracker: Detected high latency for [url=https://storage.googleapis.com/storage/v1/b/dataproc-temp-na-northeast1-813424448347-dloq6zib/o?delimiter=/&fields=items(bucket,name,timeCreated,updated,generation,metageneration,size,contentType,contentEncoding,md5Hash,crc32c,metadata),prefixes,nextPageToken&includeFoldersAsPrefixes=false&includeTrailingDelimiter=true&maxResults=1&prefix=7a505898-fbd1-4145-b077-f55fd0ac2393/spark-job-history/; invocationId=gl-java/11.0.30 gdcl/2.1.1 linux/6.1.0 gccl-invocation-id/2aea70ae]. durationMs=317; method=GET; thread=gcsfs-misc-0 [CONTEXT ratelimit_period="10 SECONDS" ]
+26/12/05 18:18:45 INFO GoogleCloudStorageImpl: Ignoring exception of type GoogleJsonResponseException; verified object already exists with desired state.
+26/12/05 18:18:48 INFO GoogleHadoopOutputStream: hflush(): No-op due to rate limit (RateLimiter[stableRate=0.2qps]): readers will *not* yet see flushed data for gs://dataproc-temp-na-northeast1-813424448347-dloq6zib/7a505898-fbd1-4145-b077-f55fd0ac2393/spark-job-history/application_1796494570474_0001.inprogress [CONTEXT ratelimit_period="1 MINUTES" ]
+=================== WORD FREQUENCY SUMMARY ===================
+Articles processed            : 1000
+Total words (no stop words)   : 82995
+Unique words                  : 9416
+Highest frequency             : [said] = 2726
+Lowest frequency              : 1 (3632 words), e.g. [aaa, abandoned, abandons, abi, abiding, abkr, abolish, abolishment, abolition, abortion, absolute, absorb, abstinence, abul, abuse]
+---------------- Top 20 words ----------------
+said                 2726
+mln                  1286
+dlrs                 1004
+pct                  875
+vs                   676
+billion              672
+year                 661
+company              505
+bank                 466
+cts                  423
+inc                  402
+new                  397
+net                  368
+corp                 358
+stock                322
+market               315
+one                  294
+shares               271
+loss                 270
+trade                268
+==============================================================
